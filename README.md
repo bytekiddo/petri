@@ -11,9 +11,9 @@ One small artificial-life world, running at one tick per real second since genes
 Written into this file by the kernel at every heartbeat.
 
 <!-- status:start -->
-**Eon 1** since tick 0 · **canonical tick** 7747875 · **genesis** 2026-08-30T15:42:34.270Z · **heartbeat** 2026-11-28T07:55:24.342Z
+**Eon 1** since tick 0 · **canonical tick** 7791998 · **genesis** 2026-08-30T15:42:34.270Z · **heartbeat** 2026-11-28T20:10:14.767Z
 
-**Iteration** 173 · **last cycle** 2026-11-28T07:56:57.011Z · **world score** 0.9388 · **failure streak** 0
+**Iteration** 174 · **last cycle** 2026-11-28T20:11:38.440Z · **world score** 0.9093 · **failure streak** 1
 
 **Sun (budget)** $3.57 spent of $50 this month (2026-11) · lifetime key usage $15.36
 
