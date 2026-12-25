@@ -1,9 +1,9 @@
 {
-  "iteration": 213,
+  "iteration": 214,
   "month": "2026-12",
   "monthSpend": 0,
   "monthlyBudget": 50,
-  "failStreak": 1,
+  "failStreak": 2,
   "models": {
     "steward": "openai/gpt-6.1-terra",
     "physicist": "openai/gpt-6.1-terra",
@@ -14,16 +14,16 @@
   "baseline": {
     "survival": 1,
     "persistence": 1,
-    "diversity": 0.7355378131447103,
+    "diversity": 0.727180448818421,
     "dynamism": 1,
-    "complexity": 0.836826869419643,
-    "score": 0.9075,
+    "complexity": 0.8434971400669642,
+    "score": 0.9069,
     "seeds": 5,
     "ticks": 4000,
-    "from": "tick 10033518",
-    "wallMs": 46145
+    "from": "tick 10074359",
+    "wallMs": 43941
   },
-  "lastRun": "2026-12-24T18:50:41.205Z",
+  "lastRun": "2026-12-25T06:10:50.683Z",
   "genesis": "2026-08-30T15:42:34.270Z",
   "eons": [
     {
@@ -33,8 +33,8 @@
       "endTick": null
     }
   ],
-  "canonTick": 10033518,
-  "heartbeatAt": "2026-12-24T18:49:05.434Z",
+  "canonTick": 10074359,
+  "heartbeatAt": "2026-12-25T06:09:15.353Z",
   "keyUsage": {
     "usage": 15.361521345,
     "limit": null
